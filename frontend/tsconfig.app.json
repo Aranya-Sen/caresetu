@@ -25,5 +25,6 @@
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true
   },
-  "include": ["src"]
+  "include": ["src"],
+  "exclude": ["../backend", "../docs", "node_modules", "dist", "**/*.test.ts", "**/*.test.tsx"]
 }
