@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --cs-bg: #f8fafc;
+  --cs-surface: #ffffff;
+  --cs-text: #0f172a;
+  --cs-muted: #475569;
+  --cs-border: #e2e8f0;
+  --cs-teal: #0d9488;
+  --cs-teal-deep: #115e59;
+  --cs-orange: #f97316;
+  --cs-alert: #dc2626;
+  --cs-success: #16a34a;
+}
+
+.dark {
+  --cs-bg: #0b1120;
+  --cs-surface: #111827;
+  --cs-text: #f1f5f9;
+  --cs-muted: #94a3b8;
+  --cs-border: #1e293b;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", "Noto Sans Bengali", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--cs-bg);
+    color: var(--cs-text);
+    transition: background-color 150ms ease, color 150ms ease;
+  }
+}

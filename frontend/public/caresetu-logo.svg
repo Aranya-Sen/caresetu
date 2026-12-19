@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="CareSetu Logo">
+  <rect width="40" height="40" rx="10" fill="#0D9488"/>
+  <path d="M9 22.5C9 18.358 13.925 15 20 15C26.075 15 31 18.358 31 22.5" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M20 19.5V27.5M16 23.5H24" stroke="white" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="9" cy="24.5" r="2.2" fill="#F97360"/>
+  <circle cx="31" cy="24.5" r="2.2" fill="#F97360"/>
+</svg>
+
