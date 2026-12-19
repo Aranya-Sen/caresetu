@@ -26,5 +26,5 @@
     "noFallthroughCasesInSwitch": true
   },
   "include": ["src"],
-  "exclude": ["../backend", "../docs", "node_modules", "dist", "**/*.test.ts", "**/*.test.tsx"]
+  "exclude": ["../backend", "../docs", "node_modules", "dist", "src/test/**/*"]
 }
