@@ -66,3 +66,10 @@ Desktop.ini
 # package-lock.json
 # yarn.lock
 # pnpm-lock.yaml
+
+# Development artifacts - keep locally but not in GitHub
+.deployment-docs/
+.development-logs/
+docs/screenshots/
+docs/demo-assets/
+docs/CONVERT_TO_PNG.md
