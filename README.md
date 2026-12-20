@@ -107,9 +107,19 @@ Key user flows:
 ```
 .
 ├── README.md                # this file
-├── .gitignore               # includes .env, node_modules, dist
-├── AGENTS.md                # AI development workflow rules
-├── backend/
+├── .env.example             # every key the app needs, no values
+├── .gitignore               # includes .env
+├── architecture.png         # one diagram of how it works
+├── docs/
+│   ├── slides.pdf           # the Buildathon presentation template, filled in
+│   ├── architecture.svg     # source diagram file
+│   ├── demo-assets/         # sample prescriptions and lab reports for testing
+│   └── screenshots/         # UI screenshots for documentation
+├── src/
+│   ├── memory/              # the only code that talks to Geniffy
+│   ├── app/                 # UI, pages or bot handlers
+│   └── server/              # API routes, agent logic, model calls
+├── backend/                 # Node.js backend API (actual code location)
 │   ├── .env.example         # all required keys (DATABASE_URL, GENIFFY_API_KEY, etc.)
 │   ├── package.json
 │   ├── tsconfig.json
@@ -140,11 +150,12 @@ Key user flows:
 │       │   ├── passport.ts   # QR token issue/revoke
 │       │   └── privacy.ts    # consent, transparency, forget()
 │       └── tests/            # 9 test suites (unit, integration, E2E)
-├── frontend/
+├── frontend/                # React frontend application (actual code location)
 │   ├── .env.example         # VITE_API_URL
 │   ├── package.json
 │   ├── tsconfig.app.json
 │   ├── vite.config.ts
+│   ├── vercel.json          # SPA routing configuration
 │   └── src/
 │       ├── main.tsx
 │       ├── App.tsx
