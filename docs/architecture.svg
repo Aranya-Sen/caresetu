@@ -1,0 +1,163 @@
+<svg viewBox="0 0 1200 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .title { font: bold 32px sans-serif; fill: #1a1a1a; }
+      .subtitle { font: 16px sans-serif; fill: #666; }
+      .label { font: bold 14px sans-serif; fill: #1a1a1a; }
+      .text { font: 12px sans-serif; fill: #333; }
+      .small { font: 11px sans-serif; fill: #666; }
+      .box { fill: #fff; stroke: #333; stroke-width: 2; }
+      .frontend { fill: #E3F2FD; stroke: #1976D2; stroke-width: 2; }
+      .backend { fill: #FFF3E0; stroke: #F57C00; stroke-width: 2; }
+      .database { fill: #E8F5E9; stroke: #388E3C; stroke-width: 2; }
+      .external { fill: #F3E5F5; stroke: #7B1FA2; stroke-width: 2; }
+      .arrow { fill: none; stroke: #666; stroke-width: 2; marker-end: url(#arrowhead); }
+      .arrow-blue { fill: none; stroke: #1976D2; stroke-width: 2; marker-end: url(#arrowhead-blue); }
+      .arrow-orange { fill: none; stroke: #F57C00; stroke-width: 2; marker-end: url(#arrowhead-orange); }
+      .arrow-green { fill: none; stroke: #388E3C; stroke-width: 2; marker-end: url(#arrowhead-green); }
+      .arrow-purple { fill: none; stroke: #7B1FA2; stroke-width: 2; marker-end: url(#arrowhead-purple); }
+      .tech { font: italic 11px sans-serif; fill: #999; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#666" />
+    </marker>
+    <marker id="arrowhead-blue" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#1976D2" />
+    </marker>
+    <marker id="arrowhead-orange" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#F57C00" />
+    </marker>
+    <marker id="arrowhead-green" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#388E3C" />
+    </marker>
+    <marker id="arrowhead-purple" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <polygon points="0 0, 10 3, 0 6" fill="#7B1FA2" />
+    </marker>
+  </defs>
+
+  <text x="600" y="40" text-anchor="middle" class="title">CareSetu Architecture</text>
+  <text x="600" y="65" text-anchor="middle" class="subtitle">Continuity of Care Across Hospitals - Buildathon 2026</text>
+
+  <g id="user-layer">
+    <rect x="500" y="100" width="200" height="60" rx="8" class="box" style="fill: #FAFAFA;"/>
+    <text x="600" y="125" text-anchor="middle" class="label">👤 Patient / Healthcare Provider</text>
+    <text x="600" y="145" text-anchor="middle" class="small">Web Browser (Mobile/Desktop)</text>
+  </g>
+
+  <g id="frontend">
+    <rect x="400" y="200" width="400" height="140" rx="8" class="frontend"/>
+    <text x="600" y="225" text-anchor="middle" class="label">Frontend (Vercel)</text>
+    <text x="600" y="245" text-anchor="middle" class="tech">React 19 · Vite · TailwindCSS · React Router</text>
+    
+    <g id="frontend-features">
+      <rect x="420" y="260" width="160" height="60" rx="4" class="box" style="fill: #E3F2FD;"/>
+      <text x="500" y="280" text-anchor="middle" class="text">UI Components</text>
+      <text x="500" y="295" text-anchor="middle" class="small">• CareScan (OCR Upload)</text>
+      <text x="500" y="308" text-anchor="middle" class="small">• CareBrief Dashboard</text>
+      
+      <rect x="620" y="260" width="160" height="60" rx="4" class="box" style="fill: #E3F2FD;"/>
+      <text x="700" y="280" text-anchor="middle" class="text">Features</text>
+      <text x="700" y="295" text-anchor="middle" class="small">• CareShield (Safety)</text>
+      <text x="700" y="308" text-anchor="middle" class="small">• CarePassport (QR)</text>
+    </g>
+  </g>
+
+  <g id="backend">
+    <rect x="350" y="400" width="500" height="200" rx="8" class="backend"/>
+    <text x="600" y="425" text-anchor="middle" class="label">Backend API (Render)</text>
+    <text x="600" y="445" text-anchor="middle" class="tech">Node.js · Express · TypeScript · JWT Auth</text>
+    
+    <g id="backend-services">
+      <rect x="370" y="460" width="140" height="120" rx="4" class="box" style="fill: #FFF3E0;"/>
+      <text x="440" y="480" text-anchor="middle" class="text">Auth Services</text>
+      <text x="440" y="495" text-anchor="middle" class="small">• PIN/Password Login</text>
+      <text x="440" y="508" text-anchor="middle" class="small">• Google OAuth 2.0</text>
+      <text x="440" y="521" text-anchor="middle" class="small">• JWT Token Mgmt</text>
+      <text x="440" y="534" text-anchor="middle" class="small">• Patient Registration</text>
+      <text x="440" y="547" text-anchor="middle" class="small">• Privacy Controls</text>
+      <text x="440" y="560" text-anchor="middle" class="small">• Row-Level Security</text>
+      
+      <rect x="530" y="460" width="140" height="120" rx="4" class="box" style="fill: #FFF3E0;"/>
+      <text x="600" y="480" text-anchor="middle" class="text">Clinical Services</text>
+      <text x="600" y="495" text-anchor="middle" class="small">• Visit CRUD</text>
+      <text x="600" y="508" text-anchor="middle" class="small">• Medication Tracking</text>
+      <text x="600" y="521" text-anchor="middle" class="small">• Safety Checks</text>
+      <text x="600" y="534" text-anchor="middle" class="small">• Document Extraction</text>
+      <text x="600" y="547" text-anchor="middle" class="small">• QR Passport Gen</text>
+      <text x="600" y="560" text-anchor="middle" class="small">• Cross-Hospital Sync</text>
+      
+      <rect x="690" y="460" width="140" height="120" rx="4" class="box" style="fill: #FFF3E0;"/>
+      <text x="760" y="480" text-anchor="middle" class="text">AI Integration</text>
+      <text x="760" y="495" text-anchor="middle" class="small">• Memory Sync</text>
+      <text x="760" y="508" text-anchor="middle" class="small">• Clinical Extraction</text>
+      <text x="760" y="521" text-anchor="middle" class="small">• Image OCR</text>
+      <text x="760" y="534" text-anchor="middle" class="small">• Voice Transcription</text>
+      <text x="760" y="547" text-anchor="middle" class="small">• Safety Shield</text>
+      <text x="760" y="560" text-anchor="middle" class="small">• Smart Briefing</text>
+    </g>
+  </g>
+
+  <g id="database">
+    <rect x="100" y="680" width="300" height="140" rx="8" class="database"/>
+    <text x="250" y="705" text-anchor="middle" class="label">PostgreSQL Database</text>
+    <text x="250" y="725" text-anchor="middle" class="tech">Supabase · TLS Encrypted · RLS Enabled</text>
+    
+    <rect x="120" y="740" width="260" height="60" rx="4" class="box" style="fill: #E8F5E9;"/>
+    <text x="250" y="760" text-anchor="middle" class="text">Tables</text>
+    <text x="250" y="775" text-anchor="middle" class="small">patients · visits · medications · lab_results</text>
+    <text x="250" y="788" text-anchor="middle" class="small">oauth_identities · privacy_settings · audit_log</text>
+  </g>
+
+  <g id="external-geniffy">
+    <rect x="500" y="680" width="200" height="80" rx="8" class="external"/>
+    <text x="600" y="705" text-anchor="middle" class="label">🧠 Geniffy API</text>
+    <text x="600" y="725" text-anchor="middle" class="tech">Persistent Memory</text>
+    <text x="600" y="740" text-anchor="middle" class="small">• Patient Context</text>
+    <text x="600" y="753" text-anchor="middle" class="small">• Clinical Briefings</text>
+  </g>
+
+  <g id="external-gemini">
+    <rect x="750" y="680" width="200" height="80" rx="8" class="external"/>
+    <text x="850" y="705" text-anchor="middle" class="label">✨ Google Gemini</text>
+    <text x="850" y="725" text-anchor="middle" class="tech">gemini-3.5-flash-lite</text>
+    <text x="850" y="740" text-anchor="middle" class="small">• Document OCR</text>
+    <text x="850" y="753" text-anchor="middle" class="small">• Voice Transcription</text>
+  </g>
+
+  <g id="external-google">
+    <rect x="1000" y="680" width="150" height="80" rx="8" class="external"/>
+    <text x="1075" y="705" text-anchor="middle" class="label">🔐 Google OAuth</text>
+    <text x="1075" y="725" text-anchor="middle" class="tech">OAuth 2.0</text>
+    <text x="1075" y="740" text-anchor="middle" class="small">• Identity Provider</text>
+    <text x="1075" y="753" text-anchor="middle" class="small">• Secure Sign-In</text>
+  </g>
+
+  <path d="M 600 160 L 600 200" class="arrow-blue"/>
+  <text x="620" y="185" class="small">HTTPS</text>
+
+  <path d="M 600 340 L 600 400" class="arrow-orange"/>
+  <text x="620" y="375" class="small">REST API</text>
+
+  <path d="M 440 600 L 300 680" class="arrow-green"/>
+  <text x="340" y="645" class="small">SQL Queries</text>
+
+  <path d="M 600 600 L 600 680" class="arrow-purple"/>
+  <text x="620" y="645" class="small">Memory API</text>
+
+  <path d="M 760 600 L 820 680" class="arrow-purple"/>
+  <text x="800" y="645" class="small">AI API</text>
+
+  <path d="M 850 520 L 1000 720" class="arrow-purple"/>
+  <text x="920" y="615" class="small">OAuth</text>
+
+  <g id="legend">
+    <text x="50" y="870" class="label">Tech Stack:</text>
+    <text x="50" y="890" class="small">Frontend: React 19, Vite, TailwindCSS, React Router, TanStack Query</text>
+    <text x="600" y="890" class="small">Backend: Node.js, Express, TypeScript, PostgreSQL, JWT</text>
+  </g>
+
+  <g id="urls">
+    <text x="1050" y="870" text-anchor="end" class="small">🌐 caresetu-cyan.vercel.app</text>
+    <text x="1050" y="890" text-anchor="end" class="small">🔧 caresetu-je19.onrender.com</text>
+  </g>
+</svg>
